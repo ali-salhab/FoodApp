@@ -4,8 +4,10 @@
     "slug": "FoodApp",
     "version": "1.0.0",
     "orientation": "portrait",
+    // icon of app
     "icon": "./assets/images/icon.png",
     "scheme": "foodapp",
+    //mode of app ligth of dark
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -22,6 +24,8 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "bundler": "metro",
+
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
